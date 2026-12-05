@@ -25,7 +25,7 @@ else:
     transfer_seconds = total_megabits / upload_speed_mbps
     transfer_minutes = transfer_seconds / 60
 
-    print("\n--- Storage & Transfer Summary ---")
+   print("\n=== Digital Storage & Transfer Report ===")
     print("Student:", student_name)
     print(f"Total storage (MB): {total_mb:.2f}")
     print(f"Approx. total storage (GB): {total_gb:.2f}")
