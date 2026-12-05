@@ -28,7 +28,7 @@ else:
 realistic_seconds = transfer_seconds / 0.80
     realistic_minutes = realistic_seconds / 60
 
-    print("\n--- Storage & Transfer Summary ---")
+    print("\n*** Storage & Network Transfer Summary ***")
     print("Student:", student_name)
     print(f"Total storage (MB): {total_mb:.2f}")
     print(f"Approx. total storage (GB): {total_gb:.2f}")
